@@ -11,7 +11,7 @@ print('Before mean imputation:')
 print(titanic_df.isnull().sum())
 
 # Impute missing values in the 'age' column using the mean method
-titanic_df['age'].fillna(titanic_df['age'].mean(), inplace=True)
+titanic_df['age'].fillna(titanic_df['age'].median(), inplace=True)
 
 # Print the number of missing values in each column after imputation
 print('\nAfter mean imputation:')
