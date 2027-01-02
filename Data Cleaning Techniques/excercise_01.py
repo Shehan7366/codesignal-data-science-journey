@@ -1,3 +1,4 @@
+import numpy as np
 import seaborn as sns
 from sklearn.preprocessing import MinMaxScaler, StandardScaler, RobustScaler
 
